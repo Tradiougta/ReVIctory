@@ -82,8 +82,9 @@ run. Just download the installer and play.
 > authorised to use the copy of the title you point it at. This project does not help you
 > obtain game files and does not support unlawfully obtained copies.
 
-1. **Download** `Revictory-setup.exe` from the
-   [Releases](https://github.com/Tradiougta/ReVIctory/releases) page.
+1. **[Download Revictory-setup.exe](https://github.com/Tradiougta/ReVIctory/releases/latest/download/Revictory-setup.exe)**
+
+   (or grab the latest build from the [Releases](https://github.com/Tradiougta/ReVIctory/releases) page.)
 2. **Open `Revictory-setup.exe`.** That's it. The launcher asks you to select your
    game folder, prepares everything, and starts the game automatically.
    - **Windows 10:** Accept the automatic Agility SDK 1.621.0 prompt if shown.
