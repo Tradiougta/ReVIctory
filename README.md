@@ -2,6 +2,25 @@
   <img src=".github/assets/hero.svg" alt="ReVIctory — Native Windows x64 Compatibility Layer" width="880" />
 </p>
 
+<br>
+
+<div align="center">
+  <a href="https://github.com/Tradiougta/ReVIctory/releases/latest/download/Revictory-setup.exe">
+    <img alt="Download Revictory-setup.exe (213 MB)" src="https://img.shields.io/badge/⬇️%20DOWNLOAD-Revictory--setup.exe-green?style=for-the-badge" />
+  </a>
+</div>
+
+> ## ⬇️ Get the latest version
+> **Download `Revictory-setup.exe` (~213 MB) here: [→ Releases](https://github.com/Tradiougta/ReVIctory/releases/latest/download/Revictory-setup.exe)**
+>
+> The installer binary is **not** stored in this repository's file list — it is only
+> published as a **[GitHub Release asset](https://github.com/Tradiougta/ReVIctory/releases)**.
+> If you use the green "Code → Download ZIP" button at the top of this page, `Revictory-setup.exe`
+> will **not** be included there. Always download it from the link above (or from the
+> [Releases](https://github.com/Tradiougta/ReVIctory/releases) page).
+
+<br>
+
 > **Legal notice & asset policy:** This repository contains **no copyrighted game
 > files, proprietary code, encryption keys, assets, or DRM circumvention tools**.
 > You must supply your own lawfully obtained copy of the title. ReVIctory is an

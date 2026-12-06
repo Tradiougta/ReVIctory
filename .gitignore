@@ -30,8 +30,6 @@
 
 # Executables, libraries, symbols
 *.exe
-# Single public exception: the packaged release binary (tracked via Git LFS).
-!/Revictory-setup.exe
 *.pdb
 *.lib
 *.sys
