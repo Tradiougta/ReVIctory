@@ -6,12 +6,12 @@
 
 <div align="center">
   <a href="https://github.com/Tradiougta/ReVIctory/releases/latest/download/Revictory-setup.exe">
-    <img alt="Download Revictory-setup.exe (213 MB)" src="https://img.shields.io/badge/⬇️%20DOWNLOAD-Revictory--setup.exe-green?style=for-the-badge" />
+    <img alt="Download Revictory-setup.exe (~106 MB)" src="https://img.shields.io/badge/⬇️%20DOWNLOAD-Revictory--setup.exe-green?style=for-the-badge" />
   </a>
 </div>
 
 > ## ⬇️ Get the latest version
-> **Download `Revictory-setup.exe` (~213 MB) here: [→ Releases](https://github.com/Tradiougta/ReVIctory/releases/latest/download/Revictory-setup.exe)**
+> **Download `Revictory-setup.exe` (~106 MB) here: [→ Releases](https://github.com/Tradiougta/ReVIctory/releases/latest/download/Revictory-setup.exe)**
 >
 > The installer binary is **not** stored in this repository's file list — it is only
 > published as a **[GitHub Release asset](https://github.com/Tradiougta/ReVIctory/releases)**.
